@@ -7,6 +7,7 @@
  */
 import { chromium } from 'playwright-core';
 import fs from 'node:fs/promises';
+import sharp from 'sharp';
 import { browserOptions, BASE, allPages } from './helpers.mjs';
 
 const filter = process.argv[2] && process.argv[2] !== 'all' ? process.argv[2] : '';
@@ -27,8 +28,10 @@ for (const w of widths) {
       window.scrollTo(0, 0);
       await Promise.all([...document.images].map((img) => (img.complete ? null : new Promise((r) => { img.onload = img.onerror = r; }))));
     });
-    const file = `${OUT}/${p.replace('/', '_').replace('.html', '')}_${names[w] || w}.jpg`;
-    await page.screenshot({ path: file, fullPage: true, type: 'jpeg', quality: 70 });
+    const file = `${OUT}/${p.replace('/', '_').replace('.html', '')}_${names[w] || w}.webp`;
+    const buf = await page.screenshot({ fullPage: true, type: 'png' });
+    // WebP keeps the repository light; very tall pages are scaled to WebP's 16383px limit.
+    await sharp(buf).resize({ height: 16000, withoutEnlargement: true }).webp({ quality: 60, effort: 5 }).toFile(file);
     console.log('saved', file);
   }
   await ctx.close();

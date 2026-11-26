@@ -43,7 +43,7 @@ ${pageHero(c, {
 
 <section class="section-tight" aria-label="${c.t('Contact details', 'بيانات التواصل')}">
   <div class="container">
-    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+    <ul class="grid gap-5 sm:grid-cols-2 xl:grid-cols-[1.1fr_1fr_1fr_1.15fr]">
       ${card(icon('mail', 'h-6 w-6'), 'pink', c.t('Email us', 'راسلنا'), `<a href="mailto:${contact.email}" class="font-semibold text-brand-blue hover:underline" dir="ltr">${contact.email}</a>`)}
       ${card(icon('phone', 'h-6 w-6'), 'blue', c.t('Call us', 'اتصل بنا'), `<a href="tel:${contact.phone.tel}" class="font-semibold text-brand-blue hover:underline" dir="ltr">${contact.phone.display}</a>`)}
       ${card(brandIcon('whatsapp', 'h-6 w-6'), 'cyan', c.t('Mobile & WhatsApp', 'الجوال وواتساب'), `<a href="tel:${contact.mobile.tel}" class="font-semibold text-brand-blue hover:underline" dir="ltr">${contact.mobile.display}</a><br><a href="${contact.mobile.whatsapp}" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-brand-pink-700 hover:underline">${c.t('Chat on WhatsApp', 'محادثة عبر واتساب')}<span class="sr-only">${newTab(c)}</span></a>`)}

@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-11-26T14:26:35.847Z",
+  "startedAt": "2026-11-26T15:22:29.546Z",
   "pages": {
     "en/about.html@360": {
       "overflow": 0,
@@ -789,7 +789,7 @@
     }
   ],
   "failures": [],
-  "finishedAt": "2026-11-26T14:30:14.593Z",
+  "finishedAt": "2026-11-26T15:24:53.786Z",
   "summary": {
     "pages": 32,
     "pageRuns": 160,
