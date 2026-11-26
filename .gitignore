@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# Local temp files
+*.tmp.mjs
+.lighthouseci/

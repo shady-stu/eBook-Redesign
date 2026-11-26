@@ -1,0 +1,806 @@
+{
+  "startedAt": "2026-11-26T14:26:35.847Z",
+  "pages": {
+    "en/about.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/article-instructional-design-strategies.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/article-learning-analytics.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/article-overwhelmed-employee.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/blog.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/contact.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/digital-library.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/education-strategies.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/educational-games.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/gallery.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/index.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/interactive-books.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/language-learning.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/live-lessons.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/partners.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/services.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/about.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/article-instructional-design-strategies.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/article-learning-analytics.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/article-overwhelmed-employee.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/blog.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/contact.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/digital-library.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/education-strategies.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/educational-games.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/gallery.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/index.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/interactive-books.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/language-learning.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/live-lessons.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/partners.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/services.html@360": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/about.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/article-instructional-design-strategies.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/article-learning-analytics.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/article-overwhelmed-employee.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/blog.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/contact.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/digital-library.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/education-strategies.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/educational-games.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/gallery.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/index.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/interactive-books.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/language-learning.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/live-lessons.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/partners.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/services.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/about.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/article-instructional-design-strategies.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/article-learning-analytics.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/article-overwhelmed-employee.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/blog.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/contact.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/digital-library.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/education-strategies.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/educational-games.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/gallery.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/index.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/interactive-books.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/language-learning.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/live-lessons.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/partners.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/services.html@390": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/about.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/article-instructional-design-strategies.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/article-learning-analytics.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/article-overwhelmed-employee.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/blog.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/contact.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/digital-library.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/education-strategies.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/educational-games.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/gallery.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/index.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/interactive-books.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/language-learning.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/live-lessons.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/partners.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/services.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/about.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/article-instructional-design-strategies.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/article-learning-analytics.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/article-overwhelmed-employee.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/blog.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/contact.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/digital-library.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/education-strategies.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/educational-games.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/gallery.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/index.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/interactive-books.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/language-learning.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/live-lessons.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/partners.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/services.html@768": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/about.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/article-instructional-design-strategies.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/article-learning-analytics.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/article-overwhelmed-employee.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/blog.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/contact.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/digital-library.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/education-strategies.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/educational-games.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/gallery.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/index.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/interactive-books.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/language-learning.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/live-lessons.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/partners.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/services.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/about.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/article-instructional-design-strategies.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/article-learning-analytics.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/article-overwhelmed-employee.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/blog.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/contact.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/digital-library.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/education-strategies.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/educational-games.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/gallery.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/index.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/interactive-books.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/language-learning.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/live-lessons.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/partners.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "ar/services.html@1024": {
+      "overflow": 0,
+      "errors": []
+    },
+    "en/about.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/article-instructional-design-strategies.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/article-learning-analytics.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/article-overwhelmed-employee.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/blog.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/contact.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/digital-library.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/education-strategies.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/educational-games.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/gallery.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/index.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/interactive-books.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/language-learning.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/live-lessons.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/partners.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "en/services.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/about.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/article-instructional-design-strategies.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/article-learning-analytics.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/article-overwhelmed-employee.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/blog.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/contact.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/digital-library.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/education-strategies.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/educational-games.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/gallery.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/index.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/interactive-books.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/language-learning.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/live-lessons.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/partners.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    },
+    "ar/services.html@1440": {
+      "overflow": 0,
+      "errors": [],
+      "axe": []
+    }
+  },
+  "interactions": [
+    {
+      "name": "en: mobile menu opens, Escape closes and restores focus",
+      "ok": true
+    },
+    {
+      "name": "en: services dropdown keyboard navigation",
+      "ok": true
+    },
+    {
+      "name": "en: language switch opens equivalent page (keeps query)",
+      "ok": true
+    },
+    {
+      "name": "en: digital library search, category filter and empty state",
+      "ok": true
+    },
+    {
+      "name": "en: blog search, filter, empty state and pagination",
+      "ok": true
+    },
+    {
+      "name": "en: gallery filter + lightbox keyboard (arrows, Escape, focus return)",
+      "ok": true
+    },
+    {
+      "name": "en: FAQ accordion toggles",
+      "ok": true
+    },
+    {
+      "name": "en: contact form validation & honest \"not sent\" state",
+      "ok": true
+    },
+    {
+      "name": "en: newsletter validates and states it is not connected",
+      "ok": true
+    },
+    {
+      "name": "en: article copy-link writes the page URL to the clipboard",
+      "ok": true
+    },
+    {
+      "name": "ar: mobile menu opens, Escape closes and restores focus",
+      "ok": true
+    },
+    {
+      "name": "ar: services dropdown keyboard navigation",
+      "ok": true
+    },
+    {
+      "name": "ar: language switch opens equivalent page (keeps query)",
+      "ok": true
+    },
+    {
+      "name": "ar: digital library search, category filter and empty state",
+      "ok": true
+    },
+    {
+      "name": "ar: blog search, filter, empty state and pagination",
+      "ok": true
+    },
+    {
+      "name": "ar: gallery filter + lightbox keyboard (arrows, Escape, focus return)",
+      "ok": true
+    },
+    {
+      "name": "ar: FAQ accordion toggles",
+      "ok": true
+    },
+    {
+      "name": "ar: contact form validation & honest \"not sent\" state",
+      "ok": true
+    },
+    {
+      "name": "ar: newsletter validates and states it is not connected",
+      "ok": true
+    },
+    {
+      "name": "ar: article copy-link writes the page URL to the clipboard",
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "finishedAt": "2026-11-26T14:30:14.593Z",
+  "summary": {
+    "pages": 32,
+    "pageRuns": 160,
+    "widths": [
+      360,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "interactionsPassed": "20/20",
+    "failures": 0
+  }
+}
